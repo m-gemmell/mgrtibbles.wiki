@@ -9,16 +9,17 @@ Usage
 Format
 A tibble with 3,893 rows and 9 variables:
 
-Sex
+**Sex**
+
 fct Gender of the Crab - Male, Female and Indeterminate
 
-Length
+__Length__
 dbl Length of the Crab (in Feet; 1 foot = 30.48 cms)
 
-Diameter
+__Diameter__
 dbl Diameter of the Crab (in Feet; 1 foot = 30.48 cms)
 
-Height
+__Height__
 dbl Height of the Crab (in Feet; 1 foot = 30.48 cms)
 
 Weight
