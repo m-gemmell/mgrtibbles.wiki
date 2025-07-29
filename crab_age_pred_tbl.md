@@ -11,40 +11,31 @@ __Format__
 
 A tibble with 3,893 rows and 9 variables:
 
-**Sex**
-
+**Sex**:
 fct Gender of the Crab - Male, Female and Indeterminate
 
-__Length__
-
+__Length__:
 dbl Length of the Crab (in Feet; 1 foot = 30.48 cms)
 
-__Diameter__
-
+__Diameter__:
 dbl Diameter of the Crab (in Feet; 1 foot = 30.48 cms)
 
-__Height__
-
+__Height__:
 dbl Height of the Crab (in Feet; 1 foot = 30.48 cms)
 
-__Weight__
-
+__Weight__:
 dbl Weight of the Crab (in ounces; 1 Pound = 16 ounces)
 
-__'Shucked Weight'__
-
+__'Shucked Weight'__:
 dbl Weight without the shell (in ounces; 1 Pound = 16 ounces)
 
-__'Viscera Weight'__
-
+__'Viscera Weight'__:
 dbl Weight that wraps around abdominal organs deep inside body (in ounces; 1 Pound = 16 ounces)
 
-__'Shell Weight'__
-
+__'Shell Weight'__:
 dbl Weight of the Shell (in ounces; 1 Pound = 16 ounces)
 
-__Age__
-
+__Age__:
 dbl Age of the Crab (in months)
 
 __Source__
