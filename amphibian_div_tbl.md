@@ -6,7 +6,7 @@ Barrow, Lisa (2020), Predicting amphibian intraspecific diversity with machine l
 
 __Usage__
 
-amphibian_div_tbl
+`amphibian_div_tbl`
 
 __Format__
 
