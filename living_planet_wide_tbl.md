@@ -18,4 +18,4 @@ __1970-2018:__ dbl The year's average living planet index
 
 __Source__
 
-[https://www.kaggle.com/datasets/elmoallistair/living-planet-index](https://www.kaggle.com/datasets/elmoallistair/living-planet-index)
+https://www.kaggle.com/datasets/elmoallistair/living-planet-index
